@@ -1,7 +1,7 @@
 {
-  "version": "v0.14.0",
-  "tag": "horiba-app-v0.14.0",
-  "url": "https://github.com/VivekBorse0023/ota-releases/releases/download/horiba-app-v0.14.0/horiba-app-v0.14.0.swu",
-  "sha256": "5d576123b1a0706580e20065b29f51d19133d906b85c8382e726b074cc34f0ca",
-  "content_sha256": "4edac02c184d8cbb5493ef81711f46ad7e642c94d164ccbb4e14df01221a8d4a"
+  "version": "v0.15.0",
+  "tag": "horiba-app-v0.15.0",
+  "url": "https://github.com/VivekBorse0023/ota-releases/releases/download/horiba-app-v0.15.0/horiba-app-v0.15.0.swu",
+  "sha256": "36b13cef7a71427788c4d75692404fe63efb71fc718f05d6c7b89c00601600cc",
+  "content_sha256": "e836b850c489e32803916879d15cf0f26e621671b5b3cc3dc1580cff3f4c41fd"
 }
